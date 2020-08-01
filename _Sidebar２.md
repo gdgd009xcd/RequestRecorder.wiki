@@ -1,5 +1,4 @@
 ### English manuals
-[1.1.Install Setup](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.1.-Install-Setup)
 
 [1.2.Basic Usage](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.2.-Basic-Usage)
 
