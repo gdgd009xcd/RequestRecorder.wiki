@@ -1,9 +1,9 @@
 ### English manuals
-[1.1.Install Setup](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.1.-Install-Setup)
+[1.1.Install Setup](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.1.-Install-Setup)
 
-[1.2.Basic Usage](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.2.-Basic-Usage)
+[1.2.Basic Usage](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.2.-Basic-Usage)
 
-[1.3.Custom Function](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.3.Custom-Function#13custom-function)
+[1.3.Custom Function](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.3.Custom-Function#13custom-function)
 
 [1.3.1.Parameter extract with regex](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.3.Custom-Function#131-parameter-extract-with-regex)
 
