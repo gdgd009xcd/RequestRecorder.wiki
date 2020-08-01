@@ -2,6 +2,8 @@
 
 [1.2.Basic Usage](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.2.-Basic-Usage)
 
+[1.2.1. User Interface](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/1.2.1.-UserInterface#121-userinterface)
+
 [1.3.Custom Function](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.3.Custom-Function#13custom-function)
 
 [1.3.1.Parameter extract with regex](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.3.Custom-Function#131-parameter-extract-with-regex)
