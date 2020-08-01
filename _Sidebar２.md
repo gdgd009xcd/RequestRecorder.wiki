@@ -4,25 +4,25 @@
 
 [1.3.Custom Function](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.3.Custom-Function#13custom-function)
 
-[1.3.1.Parameter extract with regex](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.3.Custom-Function#131-parameter-extract-with-regex)
+[1.3.1.Parameter extract with regex](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.3.Custom-Function#131-parameter-extract-with-regex)
 
-[1.3.2.Incremental numeric parameter setting](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.3.Custom-Function#132-incremental-numeric-parameter-setting)
+[1.3.2.Incremental numeric parameter setting](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.3.Custom-Function#132-incremental-numeric-parameter-setting)
 
-[1.3.3.CSV column parameter setting](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.3.Custom-Function#133-csv-column-parameter-setting)
+[1.3.3.CSV column parameter setting](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.3.Custom-Function#133-csv-column-parameter-setting)
 
-[1.4.baseline/replace mode](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.4.baseline-replace-mode)
+[1.4.baseline/replace mode](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.4.baseline-replace-mode)
 
 ### Japanse manuals
-[2.1.セットアップ](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.1.%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
+[2.1.セットアップ](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/2.1.%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
 
-[2.2.基本的な使い方](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.2.%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E4%BD%BF%E3%81%84%E6%96%B9)
+[2.2.基本的な使い方](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/2.2.%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E4%BD%BF%E3%81%84%E6%96%B9)
 
-[2.3.カスタム機能](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.3.%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E6%A9%9F%E8%83%BD#23%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E6%A9%9F%E8%83%BD)
+[2.3.カスタム機能](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/2.3.%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E6%A9%9F%E8%83%BD#23%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E6%A9%9F%E8%83%BD)
 
-[2.3.1. 引継パラメータの正規表現抽出](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.3.%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E6%A9%9F%E8%83%BD#231-%E6%AD%A3%E8%A6%8F%E8%A1%A8%E7%8F%BE%E3%81%A7%E5%BC%95%E7%B6%99%E3%81%8E%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%82%92%E6%8A%BD%E5%87%BA)
+[2.3.1. 引継パラメータの正規表現抽出](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/2.3.%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E6%A9%9F%E8%83%BD#231-%E6%AD%A3%E8%A6%8F%E8%A1%A8%E7%8F%BE%E3%81%A7%E5%BC%95%E7%B6%99%E3%81%8E%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%82%92%E6%8A%BD%E5%87%BA)
 
-[2.3.2. 数値昇順値パラメータ設定](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.3.%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E6%A9%9F%E8%83%BD#232-%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%81%AB%E6%95%B0%E5%80%A4%E3%82%92%E6%98%87%E9%A0%86%E3%81%A7%E5%9F%8B%E3%82%81%E8%BE%BC%E3%82%80)
+[2.3.2. 数値昇順値パラメータ設定](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/2.3.%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E6%A9%9F%E8%83%BD#232-%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%81%AB%E6%95%B0%E5%80%A4%E3%82%92%E6%98%87%E9%A0%86%E3%81%A7%E5%9F%8B%E3%82%81%E8%BE%BC%E3%82%80)
 
-[2.3.3. CSVカラム値パラメータ設定](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.3.%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E6%A9%9F%E8%83%BD#233-csv%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%98%87%E9%A0%86%E3%81%AB%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A%E3%82%AB%E3%83%A9%E3%83%A0%E5%80%A4%E3%82%92%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%81%AB%E8%A8%AD%E5%AE%9A)
+[2.3.3. CSVカラム値パラメータ設定](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/2.3.%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E6%A9%9F%E8%83%BD#233-csv%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%98%87%E9%A0%86%E3%81%AB%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A%E3%82%AB%E3%83%A9%E3%83%A0%E5%80%A4%E3%82%92%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%81%AB%E8%A8%AD%E5%AE%9A)
 
-[2.4.baseline/replaceモード](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.4.baseline-replace%E3%83%A2%E3%83%BC%E3%83%89)
+[2.4.baseline/replaceモード](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/2.4.baseline-replace%E3%83%A2%E3%83%BC%E3%83%89)
