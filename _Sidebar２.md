@@ -12,7 +12,6 @@
 
 [1.3.3.CSV column parameter setting](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.3.Custom-Function#133-csv-column-parameter-setting)
 
-[1.4.baseline/replace mode](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.4.baseline-replace-mode)  
 [1.5 Conditional Parameter](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/1.5.-Conditional-Parameter(ValidCondRegex))
 
 ### Japanse manuals
