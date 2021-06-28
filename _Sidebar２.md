@@ -14,6 +14,8 @@
 
 [1.5 Conditional Parameter](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/1.5.-Conditional-Parameter(ValidCondRegex))
 
+[1.6. ZAPROXY Context Support](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/1.6.-ZAP-Proxy-Context-support)
+
 ### Japanse manuals
 [2.1.セットアップ](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/2.1.%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
 
