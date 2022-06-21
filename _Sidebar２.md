@@ -35,6 +35,6 @@
 
 [2.5 Conditional Parameter](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/1.5.-Conditional-Parameter(ValidCondRegex))
 
-[2.5. ZAPROXY Context support](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/2.5.-ZAPROXY-Context-%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88)
+[2.6. ZAPROXY Context support](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/2.6.-ZAPROXY-Context-%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88)
 
 [2.7. 複数httpリクエストシーケンス同時スキャン機能](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/2.7.-%E8%A4%87%E6%95%B0http%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%82%B7%E3%83%BC%E3%82%B1%E3%83%B3%E3%82%B9%E5%90%8C%E6%99%82%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E6%A9%9F%E8%83%BD)
