@@ -18,7 +18,7 @@
 
 [1.7. Simultaneous multipre sequence scanning](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/1.7.-Simultaneous-multipre-sequence-scanning)
 
-### Japanse manuals
+### Japanese manuals
 [2.1.セットアップ](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/2.1.%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
 
 [2.2.基本的な使い方](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/2.2.%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E4%BD%BF%E3%81%84%E6%96%B9)
