@@ -12,7 +12,7 @@
 
 [1.3.3.CSV column parameter setting](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/1.3.Custom-Function#133-csv-column-parameter-setting)
 
-[1.5 Conditional Parameter](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/1.5.-Conditional-Parameter(ValidCondRegex))
+[1.5 Conditional Parameter](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/1.5.-Conditional-Parameter%EF%BC%9A(ValidCondRegex))
 
 [1.6. ZAPROXY Context Support](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/1.6.-ZAP-Proxy-Context-support)
 
