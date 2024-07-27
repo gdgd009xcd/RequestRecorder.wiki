@@ -18,6 +18,8 @@
 
 [1.7. Simultaneous multipre sequence scanning](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/1.7.-Simultaneous-multipre-sequence-scanning)
 
+[1.8. Encoded Parameter Injector](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/1.8.-encoded-parameter-injector)
+
 ### Japanese manuals
 [2.1.セットアップ](https://github.com/gdgd009xcd/AutoMacroBuilderForZap/wiki/2.1.%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
 
